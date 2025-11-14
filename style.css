@@ -5,24 +5,26 @@
 }
 
 header {
-  background-color: #00b600;
-  height: 20vh;
+  background-color: #66bb6a;
+  height: 10vh;
   color: #ffffff;
-  padding-top: 30px;
   padding-left: 50px;
-  padding-right: 30px;
   padding-bottom: 70px;
+  padding-right: 30px;
 }
-
-h2 {
+header h2 {
+  display: block;
+  display: inline;
   display: inline-block;
   width: 40%;
   padding-left: 160px;
-  margin-top: 40px;
+  margin-top: 15px;
   font-family: "Sansita Swashed", system-ui;
 }
 
 nav {
+  display: block;
+  display: inline;
   width: 40%;
   display: inline-block;
   text-align: end;
@@ -35,21 +37,99 @@ a {
 }
 
 .background {
-  background-image: url("./css/background.png");
-  height: 80vh;
+  height: 70vh;
+  background-image: url("./assets/background.png");
   background-repeat: no-repeat;
   color: #ffffff;
   text-align: center;
   background-position: center;
   background-size: cover;
-  padding-top: 200px;
+  padding-top: 160px;
 }
 .background h1 {
+  font-size: 5rem;
+  margin-bottom: 20px;
   font-family: "Sansita Swashed", system-ui;
 }
 .background p {
-  margin-top: 15px;
+  font-size: 1.5rem;
+  width: 80%;
   margin-bottom: 15px;
-  margin-left: 350px;
-  width: 50%;
+  margin-left: 100px;
+}
+.background button {
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 20px;
+}
+
+.Cards {
+  display: flex;
+  padding-top: 50px;
+  justify-content: space-around;
+  background-color: #f1f8e9;
+  text-align: center;
+}
+
+.Card {
+  width: 20vw;
+  height: 50vh;
+  background-color: #ffffff;
+  border-radius: 20px;
+  border: solid #ffffff;
+  display: inline-block;
+}
+.Card img {
+  width: 80%;
+  border-radius: 20px 20px;
+}
+.Card h3 {
+  margin-top: 20px;
+  font-size: 1.75rem;
+}
+.Card p {
+  margin-top: 30px;
+}
+.Card button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  font-size: 1rem;
+  border-radius: 20px;
+}
+
+section {
+  padding-top: 50px;
+  justify-content: space-around;
+  background-color: #E8F5E9;
+  text-align: center;
+}
+
+.cadastroVoluntario {
+  padding-top: 10px;
+  justify-content: space-around;
+}
+.cadastroVoluntario div {
+  padding-top: 30px;
+  font-size: 1rem;
+}
+.cadastroVoluntario input {
+  width: 30%;
+  border: 3px solid #ffffff;
+  border-radius: 15px;
+  padding: 10px;
+}
+.cadastroVoluntario button {
+  width: 25%;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  font-size: 1rem;
+  border-radius: 30px;
 }/*# sourceMappingURL=style.css.map */

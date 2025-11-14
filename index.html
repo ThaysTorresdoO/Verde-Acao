@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <title>Verde Ação</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sansita+Swashed:wght@300..900&display=swap" rel="stylesheet">
-    <title>Verde Ação</title>
+  
 </head>
 
 
@@ -19,18 +20,86 @@
             <a href="#">Atividades</a>
             <a href="#">Cadastre-se</a>
         </nav>
-
     </header>
 
-   <section class="background">
-
      <main>
+        <section class="background">
 <h1>Verde Ação</h1>
 <p>Ser voluntário na Verde Ação é plantar esperança e colher transformação. Juntos, cuidamos do planeta e inspiramos mudanças reais.</p>
 <button>Quero ser voluntário</button>
-    </main>
+
    </section>
 
+
+<section class="Cards">
+
+    <article class="Card">
+        <img src="./assets/girassol.png" alt="Imagem de plantação de girassol">
+        <h3>Plantio de mudas</h3>
+        <p>Cada muda plantada ajuda a restaurar o meio ambiente</p>
+        <button>Ver mais</button>
+    </article>
+
+
+    <article class="Card">
+        <img src="./assets/criancas.png" alt="Imagem de crianças">
+        <h3>Educação Ambiental</h3>
+        <p>Promove oficinas e rodas de conversa</p>
+        <button> Ver mais</button>
+    </article>
+
+
+     <article class="Card">
+        <img src="./assets/plantacao.png" alt="Imagem de plantio">
+        <h3>Cuidados</h3>
+        <p>Ajude a manter areas preservadas</p>
+        <button> Ver mais</button>
+    </article>
+
+
+    <article class="Card">
+        <img src="./assets/florestas.png" alt="Imagem de arvores">
+        <h3>Mapeamento</h3>
+        <p>Identifique areas que precisam de mapeamento</p>
+        <button> Ver mais</button>
+    </article>
+
+</section>
+
+<section>
+    <h2> Cadastre-se como voluntário</h2>
+    <p>Faça parte de ações que transformam o mundo. Com pequenas atitudes, você pode gerar grandes impactos na natureza e na comunidade.</p>
+ </section>
+
+    <section class="cadastroVoluntario">
+        <div>
+                <!--"label"faz a etiqueta-->
+                <label for="Nome"> Nome: </label>
+             <!--"input" é o campo onde irão colocar os dados, ele sempre terá ligação com a "label"-->
+             <input type="Nome" name="Nome" id="Nome" placeholder="Nome">
+             </div>
+
+             <div>
+             <label for="email">E-mail:</label>
+             <input type="email" name="email" id="email"
+             placeholder="E-mail">
+             </div>
+
+             <div>
+                <label for="cidade">Cidade:</label>
+                <input type="text" name="cidade" id="Cidade">
+             </div>
+
+             <div>
+                <label for="atividade">Atividade:</label>
+                <input type="text" name="atividade" id="atividade" placeholder="selecione atividade">
+             </div>
+
+            <button>Cadastrar</button>
+
+    </form>
+</section>
+     </main>
 
 </body>
 </html>
